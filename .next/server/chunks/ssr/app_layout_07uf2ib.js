@@ -1,0 +1,3 @@
+module.exports=[62925,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function({children:a}){return(0,b.jsx)("html",{lang:"en",suppressHydrationWarning:!0,children:(0,b.jsx)("body",{children:a})})},"metadata",0,{title:"Sumit K. | Finance & Data Analyst",description:"Portfolio of Sumit K., a finance and data analyst focused on clear reporting, financial insight and decision-ready dashboards.",openGraph:{title:"Sumit K. | Finance & Data Analyst",description:"Financial analysis, dashboards and data storytelling designed for better decisions.",type:"website"}}])},19325,a=>{a.n(a.i(62925))}];
+
+//# sourceMappingURL=app_layout_07uf2ib.js.map

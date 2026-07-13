@@ -1,0 +1,7 @@
+Place your PDF resume in this folder, for example:
+
+public/Sumit-K-Resume.pdf
+
+Then update resumeUrl in lib/portfolio-data.js to:
+
+/resume/Sumit-K-Resume.pdf

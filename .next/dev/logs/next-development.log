@@ -1,0 +1,11 @@
+{"timestamp":"00:00:06.466","source":"Server","level":"WARN","message":"⚠ Slow filesystem detected. The benchmark took 367ms. If E:\\my portfolio\\.next/dev is a network drive, consider moving it to a local folder.\nSee more: https://nextjs.org/docs/app/guides/local-development"}
+{"timestamp":"00:00:10.797","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:19.170","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:06:52.525","source":"Server","level":"LOG","message":"✓ Compiled in 2.8s"}
+{"timestamp":"00:06:55.543","source":"Server","level":"LOG","message":"○ Compiling /_not-found/page ..."}
+{"timestamp":"00:07:22.332","source":"Server","level":"LOG","message":"✓ Compiled in 73ms"}
+{"timestamp":"00:19:23.066","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:22:22.089","source":"Server","level":"LOG","message":"✓ Compiled in 98ms"}
+{"timestamp":"00:22:40.716","source":"Server","level":"LOG","message":"✓ Compiled in 947ms"}
+{"timestamp":"00:25:29.470","source":"Server","level":"LOG","message":"✓ Compiled in 304ms"}
+{"timestamp":"00:28:42.294","source":"Server","level":"LOG","message":"✓ Compiled in 34ms"}
